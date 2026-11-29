@@ -94465,6 +94465,30 @@
    "holdDays": 5,
    "sellBy": "2026-12-04",
    "status": "open"
+  },
+  {
+   "date": "2026-11-27",
+   "strategy": "topBuys",
+   "sym": "MOS",
+   "entry": 21.04,
+   "stop": 19.48,
+   "target": 23.12,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-04",
+   "status": "open"
+  },
+  {
+   "date": "2026-11-27",
+   "strategy": "topSells",
+   "sym": "DDOG",
+   "entry": 165.75,
+   "stop": 185.26,
+   "target": 139.73,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-04",
+   "status": "open"
   }
  ]
 }

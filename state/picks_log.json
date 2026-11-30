@@ -94489,6 +94489,54 @@
    "holdDays": 5,
    "sellBy": "2026-12-04",
    "status": "open"
+  },
+  {
+   "date": "2026-11-27",
+   "strategy": "topBuys",
+   "sym": "MELI",
+   "entry": 1532.92,
+   "stop": 1434.91,
+   "target": 1663.6,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-04",
+   "status": "open"
+  },
+  {
+   "date": "2026-11-27",
+   "strategy": "topSells",
+   "sym": "DELL",
+   "entry": 316.96,
+   "stop": 372.14,
+   "target": 243.38,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-04",
+   "status": "open"
+  },
+  {
+   "date": "2026-11-27",
+   "strategy": "topSells",
+   "sym": "HPE",
+   "entry": 42.76,
+   "stop": 48.97,
+   "target": 34.48,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-04",
+   "status": "open"
+  },
+  {
+   "date": "2026-11-27",
+   "strategy": "topSells",
+   "sym": "COIN",
+   "entry": 107.04,
+   "stop": 120.06,
+   "target": 89.68,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-04",
+   "status": "open"
   }
  ]
 }

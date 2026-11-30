@@ -94537,6 +94537,42 @@
    "holdDays": 5,
    "sellBy": "2026-12-04",
    "status": "open"
+  },
+  {
+   "date": "2026-11-27",
+   "strategy": "topSells",
+   "sym": "MU",
+   "entry": 646.95,
+   "stop": 748.46,
+   "target": 511.61,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-04",
+   "status": "open"
+  },
+  {
+   "date": "2026-11-27",
+   "strategy": "topSells",
+   "sym": "FIS",
+   "entry": 28.21,
+   "stop": 30.31,
+   "target": 25.41,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-04",
+   "status": "open"
+  },
+  {
+   "date": "2026-11-27",
+   "strategy": "topSells",
+   "sym": "SRE",
+   "entry": 79.05,
+   "stop": 81.34,
+   "target": 75.99,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-04",
+   "status": "open"
   }
  ]
 }

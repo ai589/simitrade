@@ -95309,6 +95309,78 @@
    "holdDays": 5,
    "sellBy": "2026-12-07",
    "status": "open"
+  },
+  {
+   "date": "2026-11-30",
+   "strategy": "topBuys",
+   "sym": "AXON",
+   "entry": 366.46,
+   "stop": 331.6,
+   "target": 412.94,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-07",
+   "status": "open"
+  },
+  {
+   "date": "2026-11-30",
+   "strategy": "topBuys",
+   "sym": "WY",
+   "entry": 20.81,
+   "stop": 19.89,
+   "target": 22.03,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-07",
+   "status": "open"
+  },
+  {
+   "date": "2026-11-30",
+   "strategy": "topSells",
+   "sym": "OXY",
+   "entry": 55.13,
+   "stop": 57.5,
+   "target": 51.97,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-07",
+   "status": "open"
+  },
+  {
+   "date": "2026-11-30",
+   "strategy": "topSells",
+   "sym": "ROK",
+   "entry": 395.68,
+   "stop": 418.78,
+   "target": 364.88,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-07",
+   "status": "open"
+  },
+  {
+   "date": "2026-11-30",
+   "strategy": "topSells",
+   "sym": "PH",
+   "entry": 930.88,
+   "stop": 975.65,
+   "target": 871.18,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-07",
+   "status": "open"
+  },
+  {
+   "date": "2026-11-30",
+   "strategy": "topSells",
+   "sym": "ADM",
+   "entry": 67.0,
+   "stop": 70.03,
+   "target": 62.96,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-07",
+   "status": "open"
   }
  ]
 }

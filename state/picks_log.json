@@ -95381,6 +95381,90 @@
    "holdDays": 5,
    "sellBy": "2026-12-07",
    "status": "open"
+  },
+  {
+   "date": "2026-11-30",
+   "strategy": "topBuys",
+   "sym": "BE",
+   "entry": 192.42,
+   "stop": 160.12,
+   "target": 235.48,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-07",
+   "status": "open"
+  },
+  {
+   "date": "2026-11-30",
+   "strategy": "topBuys",
+   "sym": "KLAC",
+   "entry": 145.97,
+   "stop": 129.8,
+   "target": 167.53,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-07",
+   "status": "open"
+  },
+  {
+   "date": "2026-11-30",
+   "strategy": "topBuys",
+   "sym": "ON",
+   "entry": 68.29,
+   "stop": 61.5,
+   "target": 77.35,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-07",
+   "status": "open"
+  },
+  {
+   "date": "2026-11-30",
+   "strategy": "topBuys",
+   "sym": "EXE",
+   "entry": 86.79,
+   "stop": 83.13,
+   "target": 91.67,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-07",
+   "status": "open"
+  },
+  {
+   "date": "2026-11-30",
+   "strategy": "topSells",
+   "sym": "WMB",
+   "entry": 67.66,
+   "stop": 70.84,
+   "target": 63.42,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-07",
+   "status": "open"
+  },
+  {
+   "date": "2026-11-30",
+   "strategy": "topSells",
+   "sym": "DELL",
+   "entry": 328.4,
+   "stop": 381.78,
+   "target": 257.22,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-07",
+   "status": "open"
+  },
+  {
+   "date": "2026-11-30",
+   "strategy": "topSells",
+   "sym": "MELI",
+   "entry": 1542.0,
+   "stop": 1635.86,
+   "target": 1416.86,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-07",
+   "status": "open"
   }
  ]
 }

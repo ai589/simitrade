@@ -96277,6 +96277,54 @@
    "holdDays": 5,
    "sellBy": "2026-12-08",
    "status": "open"
+  },
+  {
+   "date": "2026-12-01",
+   "strategy": "topBuys",
+   "sym": "CAT",
+   "entry": 590.01,
+   "stop": 548.01,
+   "target": 646.01,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-08",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-01",
+   "strategy": "topBuys",
+   "sym": "INTC",
+   "entry": 62.54,
+   "stop": 54.89,
+   "target": 72.74,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-08",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-01",
+   "strategy": "topSells",
+   "sym": "SLB",
+   "entry": 49.58,
+   "stop": 52.05,
+   "target": 46.28,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-08",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-01",
+   "strategy": "topSells",
+   "sym": "PM",
+   "entry": 179.74,
+   "stop": 187.36,
+   "target": 169.58,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-08",
+   "status": "open"
   }
  ]
 }

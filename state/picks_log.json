@@ -88916,7 +88916,11 @@
    "side": "long",
    "holdDays": 10,
    "sellBy": "2026-12-01",
-   "status": "open"
+   "status": "time-exit",
+   "exitDate": "2026-12-02",
+   "exitPx": 720.92,
+   "days": 10,
+   "retPct": 4.44
   },
   {
    "date": "2026-11-17",
@@ -88944,7 +88948,11 @@
    "side": "long",
    "holdDays": 10,
    "sellBy": "2026-12-01",
-   "status": "open"
+   "status": "time-exit",
+   "exitDate": "2026-12-02",
+   "exitPx": 120.05,
+   "days": 10,
+   "retPct": 1.41
   },
   {
    "date": "2026-11-17",
@@ -88956,7 +88964,11 @@
    "side": "long",
    "holdDays": 10,
    "sellBy": "2026-12-01",
-   "status": "open"
+   "status": "time-exit",
+   "exitDate": "2026-12-02",
+   "exitPx": 104.93,
+   "days": 10,
+   "retPct": -0.43
   },
   {
    "date": "2026-11-17",
@@ -92888,7 +92900,11 @@
    "side": "long",
    "holdDays": 5,
    "sellBy": "2026-12-01",
-   "status": "open"
+   "status": "time-exit",
+   "exitDate": "2026-12-02",
+   "exitPx": 164.66,
+   "days": 5,
+   "retPct": 0.03
   },
   {
    "date": "2026-11-24",
@@ -92916,7 +92932,11 @@
    "side": "long",
    "holdDays": 5,
    "sellBy": "2026-12-01",
-   "status": "open"
+   "status": "time-exit",
+   "exitDate": "2026-12-02",
+   "exitPx": 14.64,
+   "days": 5,
+   "retPct": 2.95
   },
   {
    "date": "2026-11-24",
@@ -92944,7 +92964,11 @@
    "side": "long",
    "holdDays": 5,
    "sellBy": "2026-12-01",
-   "status": "open"
+   "status": "time-exit",
+   "exitDate": "2026-12-02",
+   "exitPx": 94.97,
+   "days": 5,
+   "retPct": 6.33
   },
   {
    "date": "2026-11-24",
@@ -92956,7 +92980,11 @@
    "side": "long",
    "holdDays": 5,
    "sellBy": "2026-12-01",
-   "status": "open"
+   "status": "time-exit",
+   "exitDate": "2026-12-02",
+   "exitPx": 57.2,
+   "days": 5,
+   "retPct": -2.42
   },
   {
    "date": "2026-11-24",
@@ -92968,7 +92996,11 @@
    "side": "short",
    "holdDays": 5,
    "sellBy": "2026-12-01",
-   "status": "open"
+   "status": "time-exit",
+   "exitDate": "2026-12-02",
+   "exitPx": 151.72,
+   "days": 5,
+   "retPct": 2.36
   },
   {
    "date": "2026-11-24",
@@ -93060,7 +93092,11 @@
    "side": "short",
    "holdDays": 5,
    "sellBy": "2026-12-01",
-   "status": "open"
+   "status": "stopped",
+   "exitDate": "2026-12-02",
+   "exitPx": 107.14,
+   "days": 5,
+   "retPct": -7.47
   },
   {
    "date": "2026-11-24",
@@ -93072,7 +93108,11 @@
    "side": "short",
    "holdDays": 5,
    "sellBy": "2026-12-01",
-   "status": "open"
+   "status": "stopped",
+   "exitDate": "2026-12-02",
+   "exitPx": 853.34,
+   "days": 5,
+   "retPct": -5.87
   },
   {
    "date": "2026-11-24",
@@ -93084,7 +93124,11 @@
    "side": "long",
    "holdDays": 5,
    "sellBy": "2026-12-01",
-   "status": "open"
+   "status": "time-exit",
+   "exitDate": "2026-12-02",
+   "exitPx": 252.67,
+   "days": 5,
+   "retPct": 11.12
   },
   {
    "date": "2026-11-24",
@@ -93112,7 +93156,11 @@
    "side": "long",
    "holdDays": 5,
    "sellBy": "2026-12-01",
-   "status": "open"
+   "status": "time-exit",
+   "exitDate": "2026-12-02",
+   "exitPx": 720.92,
+   "days": 5,
+   "retPct": 1.24
   },
   {
    "date": "2026-11-24",
@@ -93140,7 +93188,11 @@
    "side": "long",
    "holdDays": 5,
    "sellBy": "2026-12-01",
-   "status": "open"
+   "status": "time-exit",
+   "exitDate": "2026-12-02",
+   "exitPx": 998.61,
+   "days": 5,
+   "retPct": 1.17
   },
   {
    "date": "2026-11-24",
@@ -93184,7 +93236,11 @@
    "side": "long",
    "holdDays": 5,
    "sellBy": "2026-12-01",
-   "status": "open"
+   "status": "time-exit",
+   "exitDate": "2026-12-02",
+   "exitPx": 94.56,
+   "days": 5,
+   "retPct": -1.75
   },
   {
    "date": "2026-11-24",
@@ -93196,7 +93252,11 @@
    "side": "long",
    "holdDays": 5,
    "sellBy": "2026-12-01",
-   "status": "open"
+   "status": "time-exit",
+   "exitDate": "2026-12-02",
+   "exitPx": 57.2,
+   "days": 5,
+   "retPct": -2.42
   },
   {
    "date": "2026-11-24",
@@ -93288,7 +93348,11 @@
    "side": "long",
    "holdDays": 5,
    "sellBy": "2026-12-01",
-   "status": "open"
+   "status": "time-exit",
+   "exitDate": "2026-12-02",
+   "exitPx": 90.07,
+   "days": 5,
+   "retPct": 15.55
   },
   {
    "date": "2026-11-24",
@@ -93300,7 +93364,11 @@
    "side": "long",
    "holdDays": 5,
    "sellBy": "2026-12-01",
-   "status": "open"
+   "status": "time-exit",
+   "exitDate": "2026-12-02",
+   "exitPx": 102.32,
+   "days": 5,
+   "retPct": 17.21
   },
   {
    "date": "2026-11-24",
@@ -93328,7 +93396,11 @@
    "side": "long",
    "holdDays": 5,
    "sellBy": "2026-12-01",
-   "status": "open"
+   "status": "time-exit",
+   "exitDate": "2026-12-02",
+   "exitPx": 52.11,
+   "days": 5,
+   "retPct": 22.32
   },
   {
    "date": "2026-11-24",
@@ -93356,7 +93428,11 @@
    "side": "long",
    "holdDays": 5,
    "sellBy": "2026-12-01",
-   "status": "open"
+   "status": "time-exit",
+   "exitDate": "2026-12-02",
+   "exitPx": 164.66,
+   "days": 5,
+   "retPct": 0.03
   },
   {
    "date": "2026-11-24",
@@ -93368,7 +93444,11 @@
    "side": "long",
    "holdDays": 5,
    "sellBy": "2026-12-01",
-   "status": "open"
+   "status": "time-exit",
+   "exitDate": "2026-12-02",
+   "exitPx": 94.97,
+   "days": 5,
+   "retPct": 6.33
   },
   {
    "date": "2026-11-24",
@@ -93396,7 +93476,11 @@
    "side": "long",
    "holdDays": 5,
    "sellBy": "2026-12-01",
-   "status": "open"
+   "status": "time-exit",
+   "exitDate": "2026-12-02",
+   "exitPx": 44.1,
+   "days": 5,
+   "retPct": -0.14
   },
   {
    "date": "2026-11-24",
@@ -93408,7 +93492,11 @@
    "side": "long",
    "holdDays": 5,
    "sellBy": "2026-12-01",
-   "status": "open"
+   "status": "time-exit",
+   "exitDate": "2026-12-02",
+   "exitPx": 37.91,
+   "days": 5,
+   "retPct": -0.42
   },
   {
    "date": "2026-11-24",
@@ -93436,7 +93524,11 @@
    "side": "short",
    "holdDays": 5,
    "sellBy": "2026-12-01",
-   "status": "open"
+   "status": "time-exit",
+   "exitDate": "2026-12-02",
+   "exitPx": 84.1,
+   "days": 5,
+   "retPct": 1.45
   },
   {
    "date": "2026-11-24",
@@ -93496,7 +93588,11 @@
    "side": "long",
    "holdDays": 5,
    "sellBy": "2026-12-01",
-   "status": "open"
+   "status": "time-exit",
+   "exitDate": "2026-12-02",
+   "exitPx": 738.86,
+   "days": 5,
+   "retPct": 2.79
   },
   {
    "date": "2026-11-24",
@@ -93540,7 +93636,11 @@
    "side": "long",
    "holdDays": 5,
    "sellBy": "2026-12-01",
-   "status": "open"
+   "status": "time-exit",
+   "exitDate": "2026-12-02",
+   "exitPx": 37.91,
+   "days": 5,
+   "retPct": -0.42
   },
   {
    "date": "2026-11-24",
@@ -93680,7 +93780,11 @@
    "side": "short",
    "holdDays": 5,
    "sellBy": "2026-12-02",
-   "status": "open"
+   "status": "stopped",
+   "exitDate": "2026-12-02",
+   "exitPx": 354.13,
+   "days": 4,
+   "retPct": -19.21
   },
   {
    "date": "2026-11-25",
@@ -93704,7 +93808,11 @@
    "side": "short",
    "holdDays": 5,
    "sellBy": "2026-12-02",
-   "status": "open"
+   "status": "stopped",
+   "exitDate": "2026-12-02",
+   "exitPx": 53.48,
+   "days": 4,
+   "retPct": -10.13
   },
   {
    "date": "2026-11-25",
@@ -93732,7 +93840,11 @@
    "side": "short",
    "holdDays": 5,
    "sellBy": "2026-12-02",
-   "status": "open"
+   "status": "stopped",
+   "exitDate": "2026-12-02",
+   "exitPx": 176.94,
+   "days": 4,
+   "retPct": -5.6
   },
   {
    "date": "2026-11-25",
@@ -94404,7 +94516,11 @@
    "side": "short",
    "holdDays": 5,
    "sellBy": "2026-12-04",
-   "status": "open"
+   "status": "stopped",
+   "exitDate": "2026-12-02",
+   "exitPx": 45.2,
+   "days": 3,
+   "retPct": -5.51
   },
   {
    "date": "2026-11-27",
@@ -94416,7 +94532,11 @@
    "side": "short",
    "holdDays": 5,
    "sellBy": "2026-12-04",
-   "status": "open"
+   "status": "stopped",
+   "exitDate": "2026-12-02",
+   "exitPx": 858.98,
+   "days": 3,
+   "retPct": -5.67
   },
   {
    "date": "2026-11-27",
@@ -94936,7 +95056,11 @@
    "side": "short",
    "holdDays": 5,
    "sellBy": "2026-12-04",
-   "status": "open"
+   "status": "stopped",
+   "exitDate": "2026-12-02",
+   "exitPx": 748.46,
+   "days": 3,
+   "retPct": -15.69
   },
   {
    "date": "2026-11-27",
@@ -94960,7 +95084,11 @@
    "side": "short",
    "holdDays": 5,
    "sellBy": "2026-12-04",
-   "status": "open"
+   "status": "stopped",
+   "exitDate": "2026-12-02",
+   "exitPx": 81.34,
+   "days": 3,
+   "retPct": -2.9
   },
   {
    "date": "2026-11-30",
@@ -95104,7 +95232,11 @@
    "side": "short",
    "holdDays": 5,
    "sellBy": "2026-12-07",
-   "status": "open"
+   "status": "stopped",
+   "exitDate": "2026-12-02",
+   "exitPx": 459.11,
+   "days": 2,
+   "retPct": -5.55
   },
   {
    "date": "2026-11-30",
@@ -95152,7 +95284,11 @@
    "side": "short",
    "holdDays": 5,
    "sellBy": "2026-12-07",
-   "status": "open"
+   "status": "stopped",
+   "exitDate": "2026-12-02",
+   "exitPx": 81.12,
+   "days": 2,
+   "retPct": -2.87
   },
   {
    "date": "2026-11-30",
@@ -96324,6 +96460,582 @@
    "side": "short",
    "holdDays": 5,
    "sellBy": "2026-12-08",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "topBuys",
+   "sym": "LITE",
+   "entry": 587.32,
+   "stop": 492.7,
+   "target": 713.48,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "topBuys",
+   "sym": "MCHP",
+   "entry": 61.83,
+   "stop": 55.95,
+   "target": 69.67,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "topBuys",
+   "sym": "CAT",
+   "entry": 586.2,
+   "stop": 545.48,
+   "target": 640.5,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "topBuys",
+   "sym": "LII",
+   "entry": 354.27,
+   "stop": 334.17,
+   "target": 381.07,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "topBuys",
+   "sym": "NRG",
+   "entry": 101.78,
+   "stop": 94.34,
+   "target": 111.7,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "topBuys",
+   "sym": "ALNY",
+   "entry": 164.66,
+   "stop": 151.69,
+   "target": 181.96,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "topBuys",
+   "sym": "HOOD",
+   "entry": 75.42,
+   "stop": 68.0,
+   "target": 85.32,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "topSells",
+   "sym": "F",
+   "entry": 11.47,
+   "stop": 12.05,
+   "target": 10.69,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "topSells",
+   "sym": "SE",
+   "entry": 69.92,
+   "stop": 74.97,
+   "target": 63.18,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "topSells",
+   "sym": "DVN",
+   "entry": 44.77,
+   "stop": 47.02,
+   "target": 41.77,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "topSells",
+   "sym": "MSTR",
+   "entry": 83.97,
+   "stop": 96.15,
+   "target": 67.73,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "topSells",
+   "sym": "SLB",
+   "entry": 49.91,
+   "stop": 52.34,
+   "target": 46.67,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "topSells",
+   "sym": "BG",
+   "entry": 92.75,
+   "stop": 97.92,
+   "target": 85.85,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "topSells",
+   "sym": "FCX",
+   "entry": 53.08,
+   "stop": 57.38,
+   "target": 47.34,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "topSells",
+   "sym": "NEM",
+   "entry": 108.26,
+   "stop": 115.21,
+   "target": 99.0,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "momTop5",
+   "sym": "APP",
+   "entry": 422.37,
+   "stop": 387.13,
+   "target": 469.35,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "momTop5",
+   "sym": "MRNA",
+   "entry": 252.67,
+   "stop": 225.64,
+   "target": 288.71,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "momTop5",
+   "sym": "PTC",
+   "entry": 196.88,
+   "stop": 194.91,
+   "target": 199.5,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "momTop5",
+   "sym": "IDXX",
+   "entry": 720.92,
+   "stop": 689.06,
+   "target": 763.4,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "momTop5",
+   "sym": "CHTR",
+   "entry": 152.3,
+   "stop": 141.46,
+   "target": 166.76,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "weeklyDip",
+   "sym": "CPRT",
+   "entry": 29.66,
+   "stop": 28.05,
+   "target": 31.8,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "weeklyDip",
+   "sym": "ABBV",
+   "entry": 286.28,
+   "stop": 275.57,
+   "target": 300.56,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "weeklyDip",
+   "sym": "DLTR",
+   "entry": 147.69,
+   "stop": 138.7,
+   "target": 159.67,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "weeklyDip",
+   "sym": "BAX",
+   "entry": 25.79,
+   "stop": 24.38,
+   "target": 27.67,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "weeklyDip",
+   "sym": "TSCO",
+   "entry": 37.73,
+   "stop": 35.7,
+   "target": 40.43,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "mom14",
+   "sym": "APP",
+   "entry": 422.37,
+   "stop": 375.39,
+   "target": 492.84,
+   "side": "long",
+   "holdDays": 10,
+   "sellBy": "2026-12-16",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "mom14",
+   "sym": "MRNA",
+   "entry": 252.67,
+   "stop": 216.63,
+   "target": 306.73,
+   "side": "long",
+   "holdDays": 10,
+   "sellBy": "2026-12-16",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "mom14",
+   "sym": "PTC",
+   "entry": 196.88,
+   "stop": 194.26,
+   "target": 200.81,
+   "side": "long",
+   "holdDays": 10,
+   "sellBy": "2026-12-16",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "mom14",
+   "sym": "IDXX",
+   "entry": 720.92,
+   "stop": 678.44,
+   "target": 784.64,
+   "side": "long",
+   "holdDays": 10,
+   "sellBy": "2026-12-16",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "mom14",
+   "sym": "CHTR",
+   "entry": 152.3,
+   "stop": 137.84,
+   "target": 173.99,
+   "side": "long",
+   "holdDays": 10,
+   "sellBy": "2026-12-16",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "valueDD",
+   "sym": "SNDK",
+   "entry": 90.07,
+   "stop": 71.96,
+   "target": 114.21,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "valueDD",
+   "sym": "NBIS",
+   "entry": 102.32,
+   "stop": 79.91,
+   "target": 132.2,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "valueDD",
+   "sym": "ALNY",
+   "entry": 164.66,
+   "stop": 151.69,
+   "target": 181.96,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "valueDD",
+   "sym": "FICO",
+   "entry": 684.52,
+   "stop": 635.57,
+   "target": 749.78,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "valueDD",
+   "sym": "RDDT",
+   "entry": 97.18,
+   "stop": 87.81,
+   "target": 109.68,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "value200",
+   "sym": "CRWV",
+   "entry": 52.11,
+   "stop": 42.87,
+   "target": 64.43,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "value200",
+   "sym": "ALNY",
+   "entry": 164.66,
+   "stop": 151.69,
+   "target": 181.96,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "value200",
+   "sym": "RDDT",
+   "entry": 97.18,
+   "stop": 87.81,
+   "target": 109.68,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "value200",
+   "sym": "INTC",
+   "entry": 60.5,
+   "stop": 53.0,
+   "target": 70.5,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "value200",
+   "sym": "TER",
+   "entry": 241.0,
+   "stop": 209.4,
+   "target": 283.14,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "shortSpike",
+   "sym": "RKLB",
+   "entry": 58.56,
+   "stop": 65.81,
+   "target": 48.9,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "shortSpike",
+   "sym": "CRWV",
+   "entry": 52.11,
+   "stop": 61.35,
+   "target": 39.79,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "shortSpike",
+   "sym": "P",
+   "entry": 111.62,
+   "stop": 125.57,
+   "target": 93.02,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "shortSpike",
+   "sym": "DELL",
+   "entry": 357.33,
+   "stop": 408.15,
+   "target": 289.57,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "shortSpike",
+   "sym": "LITE",
+   "entry": 587.32,
+   "stop": 681.94,
+   "target": 461.16,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "shortOverext",
+   "sym": "DIS",
+   "entry": 131.33,
+   "stop": 135.88,
+   "target": 125.27,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "shortOverext",
+   "sym": "MSI",
+   "entry": 560.12,
+   "stop": 577.7,
+   "target": 536.68,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "spy",
+   "sym": "SPY",
+   "entry": 738.86,
+   "stop": 0.0,
+   "target": 9000000000.0,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
    "status": "open"
   }
  ]

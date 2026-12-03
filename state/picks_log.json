@@ -97037,6 +97037,18 @@
    "holdDays": 5,
    "sellBy": "2026-12-09",
    "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "topSells",
+   "sym": "OXY",
+   "entry": 56.08,
+   "stop": 58.41,
+   "target": 52.98,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
   }
  ]
 }

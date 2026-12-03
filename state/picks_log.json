@@ -97049,6 +97049,54 @@
    "holdDays": 5,
    "sellBy": "2026-12-09",
    "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "topBuys",
+   "sym": "INTC",
+   "entry": 60.5,
+   "stop": 53.0,
+   "target": 70.5,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "topBuys",
+   "sym": "AXON",
+   "entry": 354.95,
+   "stop": 321.38,
+   "target": 399.71,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "topSells",
+   "sym": "SMCI",
+   "entry": 25.58,
+   "stop": 28.94,
+   "target": 21.1,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-02",
+   "strategy": "topSells",
+   "sym": "EME",
+   "entry": 687.0,
+   "stop": 731.64,
+   "target": 627.48,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-09",
+   "status": "open"
   }
  ]
 }

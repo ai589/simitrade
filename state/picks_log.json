@@ -97925,6 +97925,66 @@
    "holdDays": 5,
    "sellBy": "2026-12-10",
    "status": "open"
+  },
+  {
+   "date": "2026-12-03",
+   "strategy": "topBuys",
+   "sym": "INTC",
+   "entry": 63.06,
+   "stop": 55.73,
+   "target": 72.84,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-10",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-03",
+   "strategy": "topBuys",
+   "sym": "LRCX",
+   "entry": 210.94,
+   "stop": 186.56,
+   "target": 243.44,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-10",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-03",
+   "strategy": "topSells",
+   "sym": "TSM",
+   "entry": 376.05,
+   "stop": 406.04,
+   "target": 336.07,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-10",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-03",
+   "strategy": "topSells",
+   "sym": "ARE",
+   "entry": 39.37,
+   "stop": 42.22,
+   "target": 35.57,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-10",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-03",
+   "strategy": "topSells",
+   "sym": "HBAN",
+   "entry": 14.34,
+   "stop": 14.91,
+   "target": 13.58,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-10",
+   "status": "open"
   }
  ]
 }

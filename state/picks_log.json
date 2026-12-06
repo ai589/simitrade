@@ -98805,6 +98805,90 @@
    "holdDays": 5,
    "sellBy": "2026-12-11",
    "status": "open"
+  },
+  {
+   "date": "2026-12-04",
+   "strategy": "topBuys",
+   "sym": "CAT",
+   "entry": 586.44,
+   "stop": 547.88,
+   "target": 637.86,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-11",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-04",
+   "strategy": "topBuys",
+   "sym": "MCHP",
+   "entry": 62.5,
+   "stop": 56.44,
+   "target": 70.58,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-11",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-04",
+   "strategy": "topBuys",
+   "sym": "MGM",
+   "entry": 32.77,
+   "stop": 31.24,
+   "target": 34.81,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-11",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-04",
+   "strategy": "topBuys",
+   "sym": "EG",
+   "entry": 416.28,
+   "stop": 402.33,
+   "target": 434.88,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-11",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-04",
+   "strategy": "topSells",
+   "sym": "MTB",
+   "entry": 206.98,
+   "stop": 214.07,
+   "target": 197.52,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-11",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-04",
+   "strategy": "topSells",
+   "sym": "FSLR",
+   "entry": 149.66,
+   "stop": 162.41,
+   "target": 132.66,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-11",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-04",
+   "strategy": "topSells",
+   "sym": "BABA",
+   "entry": 85.38,
+   "stop": 90.33,
+   "target": 78.78,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-11",
+   "status": "open"
   }
  ]
 }

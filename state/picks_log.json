@@ -98889,6 +98889,18 @@
    "holdDays": 5,
    "sellBy": "2026-12-11",
    "status": "open"
+  },
+  {
+   "date": "2026-12-04",
+   "strategy": "topBuys",
+   "sym": "MRVL",
+   "entry": 151.91,
+   "stop": 129.91,
+   "target": 181.25,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-11",
+   "status": "open"
   }
  ]
 }

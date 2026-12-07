@@ -98901,6 +98901,30 @@
    "holdDays": 5,
    "sellBy": "2026-12-11",
    "status": "open"
+  },
+  {
+   "date": "2026-12-04",
+   "strategy": "topBuys",
+   "sym": "FIX",
+   "entry": 1183.17,
+   "stop": 1066.77,
+   "target": 1338.37,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-11",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-04",
+   "strategy": "topBuys",
+   "sym": "VRT",
+   "entry": 191.54,
+   "stop": 167.64,
+   "target": 223.4,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-11",
+   "status": "open"
   }
  ]
 }

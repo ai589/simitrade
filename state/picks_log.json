@@ -99729,6 +99729,30 @@
    "holdDays": 5,
    "sellBy": "2026-12-14",
    "status": "open"
+  },
+  {
+   "date": "2026-12-07",
+   "strategy": "topBuys",
+   "sym": "WMT",
+   "entry": 125.72,
+   "stop": 121.52,
+   "target": 131.32,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-14",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-07",
+   "strategy": "topSells",
+   "sym": "DVA",
+   "entry": 159.57,
+   "stop": 168.91,
+   "target": 147.11,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-14",
+   "status": "open"
   }
  ]
 }

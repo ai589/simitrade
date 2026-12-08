@@ -99753,6 +99753,54 @@
    "holdDays": 5,
    "sellBy": "2026-12-14",
    "status": "open"
+  },
+  {
+   "date": "2026-12-07",
+   "strategy": "topBuys",
+   "sym": "BE",
+   "entry": 195.27,
+   "stop": 162.98,
+   "target": 238.33,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-14",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-07",
+   "strategy": "topBuys",
+   "sym": "TCOM",
+   "entry": 42.19,
+   "stop": 40.21,
+   "target": 44.83,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-14",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-07",
+   "strategy": "topSells",
+   "sym": "MSTR",
+   "entry": 65.07,
+   "stop": 77.32,
+   "target": 48.73,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-14",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-07",
+   "strategy": "topSells",
+   "sym": "FITB",
+   "entry": 49.43,
+   "stop": 51.27,
+   "target": 46.97,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-14",
+   "status": "open"
   }
  ]
 }

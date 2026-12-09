@@ -100577,6 +100577,30 @@
    "holdDays": 5,
    "sellBy": "2026-12-15",
    "status": "open"
+  },
+  {
+   "date": "2026-12-08",
+   "strategy": "topSells",
+   "sym": "NKE",
+   "entry": 34.38,
+   "stop": 36.45,
+   "target": 31.62,
+   "side": "short",
+   "holdDays": 5,
+   "sellBy": "2026-12-15",
+   "status": "open"
+  },
+  {
+   "date": "2026-12-08",
+   "strategy": "weeklyDip",
+   "sym": "NCLH",
+   "entry": 18.15,
+   "stop": 16.98,
+   "target": 19.71,
+   "side": "long",
+   "holdDays": 5,
+   "sellBy": "2026-12-15",
+   "status": "open"
   }
  ]
 }
